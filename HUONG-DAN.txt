@@ -1,0 +1,23 @@
+HƯỚNG NGHIỆP 365 • V10.0 FULL FREE
+Bản thử nghiệm cho học sinh lớp 10–12 • 26/12/2026
+
+1. DÙNG TRÊN MÁY TÍNH
+Mở index.html bằng Chrome, Edge hoặc Safari mới. Không cần cài gói, đăng nhập hoặc API. Có thể gửi bản HTML độc lập cho học sinh. Nếu trình xem tệp không chạy JavaScript, tải xuống và mở trong trình duyệt. Ở chế độ tệp, lưu trữ tùy trình duyệt, hãy xuất JSON sau buổi học.
+
+2. ĐƯA LÊN GITHUB PAGES
+Giải nén ZIP. Tạo kho HUONG-NGHIEP-365 trên GitHub. Tải toàn bộ nội dung bên trong vào thư mục gốc của nhánh main, sao cho index.html nằm ngay ở gốc. Không tải tệp sao lưu học sinh. Trong Settings → Pages chọn Deploy from a branch → main → / (root) → Save. Mở địa chỉ HTTPS khi triển khai xong. Không gửi tệp ZIP thay cho địa chỉ web.
+Trên iPhone mở địa chỉ bằng Safari → Chia sẻ → Thêm vào Màn hình chính. Trên Android mở trong Chrome → menu → Cài đặt hoặc Thêm vào màn hình chính. Mở lại sau lần tải trực tuyến đầu, thử bật chế độ máy bay rồi mở lại. Các cổng trường vẫn cần mạng. Trang chủ → Chia sẻ để lấy QR có địa chỉ ứng dụng, không kèm hồ sơ. Khi thay nội dung, đổi số phiên bản cache trong sw.js.
+
+3. DÙNG TRONG LỚP
+Hồ sơ → nhập biệt danh, lớp và điểm nếu có → hoàn thành 6 phần → Kết quả → chọn nghề → Đặt mục tiêu → Lộ trình. Nhấn số 1–5 để tự chuyển câu, 3 là mức giữa. Chọn Xem lại để sửa câu. Trong Kết quả dùng In / Lưu PDF và chọn đích PDF của hệ điều hành. Trên điện thoại có thể mở bản xem trước khi in rồi chia sẻ thành tệp.
+Khám phá → Lưu so sánh. Mục Tìm trường → Dự toán để nhập số tiền riêng cho mỗi trường. Mỗi mục chỉ dùng các khoản đã nhập. Kiểm tra số tháng, học bổng và khoản còn thiếu. Nguồn trường hiển thị trực tiếp trong ứng dụng. Danh bạ không xác nhận trường có tuyển ngành cụ thể.
+Hồ sơ → Xuất JSON, thử khôi phục trước khi xóa. Trên máy dùng chung, xóa dữ liệu sau mỗi học sinh và giữ tệp cá nhân ở nơi riêng. Lưu cục bộ theo trình duyệt, không đồng bộ. Xóa dữ liệu trang có thể làm mất tiến độ. Tệp không mã hóa.
+
+4. PHẠM VI
+Bộ câu hỏi tự soạn theo khung RIASEC https://www.onetcenter.org/reports/IP_Manual.html, chưa chuẩn hóa, không phải bài kiểm tra chính thức của O*NET. Ngành, nghề, tác vụ AI và hoạt động là gợi ý giáo dục. 100 nghề thuộc 20 hướng học, điểm chung theo hướng, chưa phân biệt từng chuyên ngành sâu. Xem công thức trong Kết quả. Cần trao đổi với giáo viên, gia đình và trường đào tạo trước quyết định. Không dùng để loại học sinh. Chưa tích hợp chatbot, điểm chuẩn, lương, học phí tự cập nhật, tài khoản hay thống kê tập trung.
+Kit chạy độc lập. Mã QR dùng QRCode for JavaScript của Kazuhiko Arase (MIT), bản đóng gói từ qrcode-terminal. 
+
+Copyright (c) 2009 Kazuhiko Arase
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
