@@ -1,5 +1,12 @@
-HƯỚNG NGHIỆP 365 • V10.0 FULL FREE
+HƯỚNG NGHIỆP 365 • V30.0 FULL FREE
 Bản thử nghiệm cho học sinh lớp 10–12 • 26/12/2026
+
+ĐIỂM MỚI V30
+• Từ V10, nên xuất tệp JSON trước khi nâng cấp. Cùng địa chỉ trang trên cùng trình duyệt: khi chưa có dữ liệu V30, ứng dụng thử đọc dữ liệu V10. Nếu mở địa chỉ khác hoặc đổi thiết bị, chọn Hồ sơ → Khôi phục từ JSON. Ứng dụng chỉ lưu một hồ sơ trên một trình duyệt. Nút xóa hồ sơ xóa cả bản cục bộ V10 và V30.
+• Chọn Holland 10–12 sau 60 câu, kiểm tra lớp rồi lưu điểm. Lưu lại cùng lớp thay bản cũ khi xác nhận. Làm lại 60 câu giữ các phần khác, cần cập nhật điểm môn học và rà soát câu trả lời cũ mỗi năm.
+• Tư vấn chạy bằng từ khóa và quy tắc. Sau 60 câu có thể tự sao chép câu hỏi để dùng với AI bên ngoài. Không gắn tài khoản hay API.
+• Nhà trường → học sinh nhập mã lớp (ví dụ 12A1), xuất phiếu JSON và tự chuyển riêng cho giáo viên nếu đồng ý. Không nộp tệp sao lưu hồ sơ. Giáo viên mở Nhà trường trên máy tính, chọn nhiều phiếu trong cùng đợt, lọc lớp / khối / toàn trường, xuất CSV hoặc PDF. Phiếu chỉ bao gồm mã lớp, sáu điểm, mã ngẫu nhiên và nhãn định dạng. Mã ngẫu nhiên được giữ trong hồ sơ, có thể liên kết các lần nộp. Tên tài khoản gửi tệp cũng có thể làm lộ danh tính. Hạn chế quyền truy cập, xóa phiếu sau khi tổng hợp.
+• Phiếu cùng mã dùng bản nhập sau, khác thiết bị có thể bị đếm hai lần. Không xác thực người nộp. Dưới 5 phiếu chỉ hiện số lượng. Không công khai báo cáo có thể suy ra cá nhân. Phiếu tổng hợp nằm trong bộ nhớ tạm, mất khi tải lại. Tách đợt bằng nút xóa đợt. Không có máy chủ hay đồng bộ tự động.
 
 1. DÙNG TRÊN MÁY TÍNH
 Mở index.html bằng Chrome, Edge hoặc Safari mới. Không cần cài gói, đăng nhập hoặc API. Có thể gửi bản HTML độc lập cho học sinh. Nếu trình xem tệp không chạy JavaScript, tải xuống và mở trong trình duyệt. Ở chế độ tệp, lưu trữ tùy trình duyệt, hãy xuất JSON sau buổi học.
@@ -14,7 +21,7 @@ Khám phá → Lưu so sánh. Mục Tìm trường → Dự toán để nhập s
 Hồ sơ → Xuất JSON, thử khôi phục trước khi xóa. Trên máy dùng chung, xóa dữ liệu sau mỗi học sinh và giữ tệp cá nhân ở nơi riêng. Lưu cục bộ theo trình duyệt, không đồng bộ. Xóa dữ liệu trang có thể làm mất tiến độ. Tệp không mã hóa.
 
 4. PHẠM VI
-Bộ câu hỏi tự soạn theo khung RIASEC https://www.onetcenter.org/reports/IP_Manual.html, chưa chuẩn hóa, không phải bài kiểm tra chính thức của O*NET. Ngành, nghề, tác vụ AI và hoạt động là gợi ý giáo dục. 100 nghề thuộc 20 hướng học, điểm chung theo hướng, chưa phân biệt từng chuyên ngành sâu. Xem công thức trong Kết quả. Cần trao đổi với giáo viên, gia đình và trường đào tạo trước quyết định. Không dùng để loại học sinh. Chưa tích hợp chatbot, điểm chuẩn, lương, học phí tự cập nhật, tài khoản hay thống kê tập trung.
+Bộ câu hỏi tự soạn theo khung RIASEC https://www.onetcenter.org/reports/IP_Manual.html, chưa chuẩn hóa, không phải bài kiểm tra chính thức của O*NET. Ngành, nghề, tác vụ AI và hoạt động là gợi ý giáo dục. 150 nghề thuộc 30 hướng học, điểm chung theo hướng, chưa phân biệt từng chuyên ngành sâu. Xem công thức trong Kết quả. Cần trao đổi với giáo viên, gia đình và trường đào tạo trước quyết định. Không dùng để loại học sinh. Chưa tích hợp chatbot, điểm chuẩn, lương, học phí tự cập nhật, tài khoản hay thống kê tập trung.
 Kit chạy độc lập. Mã QR dùng QRCode for JavaScript của Kazuhiko Arase (MIT), bản đóng gói từ qrcode-terminal. 
 
 Copyright (c) 2009 Kazuhiko Arase
